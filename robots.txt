@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://radiustraderhatchet.github.io/caves-of-qud-save-editor/sitemap.xml
