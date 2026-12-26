@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Caves of Qud Save Editor banner">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#251b1b"/><stop offset="1" stop-color="#170c0c"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#wash)"/>
+<circle cx="1010" cy="160" r="300" fill="#f87171" fill-opacity=".10"/>
+<circle cx="1130" cy="500" r="190" fill="#fbbf24" fill-opacity=".12"/>
+<rect x="96" y="118" width="64" height="5" rx="2.5" fill="#f87171"/>
+<text x="96" y="251" fill="#fbecec" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Caves of Qud</text><text x="96" y="349" fill="#fbecec" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Save Editor</text>
+<text x="96" y="415" fill="#b39a9a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">edit stats, edit inventory, unlock mutations, edit, Saved profiles</text>
+<text x="96" y="548" fill="#b39a9a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="17" letter-spacing=".4">Version 1.0.0  ·  Windows</text>
+</svg>
